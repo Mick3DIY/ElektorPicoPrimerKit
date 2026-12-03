@@ -39,7 +39,7 @@ List of the connectors, pins, Pico GPIOs on the main board :
 | `CN3`      | GP9   | GP8   | VCC   | GND   | Inertial Measure Unit (MPU6050) |
 | `CN4`      | GP28  | GP27  | VCC   | GND   | |
 | `CN5`      | GP26  | GP21  | VCC   | GND   | Potentiometer, magnetic relay |
-| `CN6`      | GP16  | GP17  | VCC   | GND   | Strip LEDs (WS2812) |
+| `CN6`      | GP16  | GP17  | VCC   | GND   | Strip LEDs (WS2812), distance sensor (HC-SR04) |
 
 | Buttons | GPIO | LEDs    | GPIO |  Buzzer  | GPIO |
 |:-------:|:----:|:-------:|:----:|:--------:|:----:|
@@ -49,7 +49,7 @@ List of the connectors, pins, Pico GPIOs on the main board :
 
 ## Code :
 
-Look at the [code](code/) folder to use CircuitPython example codes. **Work In Progress !**
+Look at the [code](code/) folder to use CircuitPython (minimal) example codes. **Work In Progress !**
 
 The original MicroPython codes from Elektor and Makerfabs are in the [archives](archives/) folder.
 
@@ -61,8 +61,8 @@ The original MicroPython codes from Elektor and Makerfabs are in the [archives](
 - [x] [tft][relay] Add code for the magnetic relay
 - [x] [tft][leds] Add code for the strip LEDs
 - [x] [tft][imu] Add code for the IMU (with pull-up resistors, to add)
-- [ ] [tft][dist] Add code for the distance sensor **WIP**
-- [ ] [tft][servo] Add code for the servomotor
+- [x] [tft][dist] Add code for the distance sensor
+- [ ] [tft][servo] Add code for the servomotor **WIP**
 - [ ] [tft][wifi] Add code for the WIFI
 - [ ] [tft][dht11] Add code for the temperature sensor
 
