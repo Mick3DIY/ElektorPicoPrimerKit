@@ -31,6 +31,8 @@ If you don't have any error and see the default message, explore the other codes
 
 * `06_imu_MPU6050.py` : using the Inertial Measure Unit (MPU6050) with **pull-up resistors on SDA and SCL (4,7K Ohms each, to add)**
 
+* `07_distance_HCSR04.py` : using the ultrasonic distance sensor (HC-SR04)
+
 ### Thonny IDE plotter window examples :
 
 The slide potentiometer example (`03_potentiometer.py`) :
