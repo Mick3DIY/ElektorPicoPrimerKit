@@ -33,7 +33,7 @@ If you don't have any error and see the default message, explore the other codes
 
 * `07_distance_HCSR04.py` : using the ultrasonic distance sensor (HC-SR04)
 
-* `08_servomotor_SG90.py` : using the micro servomotor (SG90)
+* `08_servomotor_SG90.py` : using the micro servo motor (SG90)
 
 ### Thonny IDE plotter window examples :
 

@@ -14,7 +14,7 @@ import board
 # https://docs.circuitpython.org/en/latest/shared-bindings/digitalio/
 from digitalio import DigitalInOut, Direction, Pull
 
-# https://docs.circuitpython.org/en/latest/shared-bindings/pwmio/
+# https://docs.circuitpython.org/en/latest/shared-bindings/pwmio/
 import pwmio
 
 # https://docs.circuitpython.org/projects/motor/en/latest/index.html
@@ -44,24 +44,29 @@ button_K2.pull = Pull.UP
 button_K3 = DigitalInOut(board.GP22)
 button_K3.direction = Direction.INPUT
 button_K3.pull = Pull.UP
-# Micro servomotor on GP16 (CN6)
-servo_pwm = pwmio.PWMOut(board.GP16, frequency=50)
+# Micro servo motor on GP16 (CN6)
+servo_pwm = pwmio.PWMOut(board.GP16, duty_cycle=2**15, frequency=50)
 # Pulses from servo motor documentation
 servo = servo.Servo(servo_pwm, min_pulse=500, max_pulse=2400)
 
 try:
     while True:
-       
+        step_delay = 0.25
         if not button_K1.value:
+            print("Setting angle to 0 degree")
+            tft_display.show_text(splash, "Setting\nto 0°")
             servo.angle = 0
-            print("Setting angle to 0 degrees")
         if not button_K2.value:
-            servo.angle = 45
-            print("Setting angle to 45 degrees")
+            print("Setting angle to 0 -> 180 degrees")
+            for angle in range(0, 185, 5):  # 5 degrees per step
+                servo.angle = angle
+                tft_display.show_text(splash, f"Angle:\n{angle}°")
+                time.sleep(step_delay)
         if not button_K3.value:
-            servo.angle = 90
-            print("Setting angle to 90 degrees")
-
-        time.sleep(0.05)  # Debounce delay
+            print("Setting angle to 180 -> 0 degrees")
+            for angle in range(180, -5, -5):
+                servo.angle = angle
+                tft_display.show_text(splash, f"Angle:\n{angle}°")
+                time.sleep(step_delay)
 except KeyboardInterrupt:
     pass

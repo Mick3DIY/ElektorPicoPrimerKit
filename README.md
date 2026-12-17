@@ -62,8 +62,8 @@ The original MicroPython codes from Elektor and Makerfabs are in the [archives](
 - [x] [tft][leds] Add code for the strip LEDs
 - [x] [tft][imu] Add code for the IMU (with pull-up resistors, to add)
 - [x] [tft][dist] Add code for the distance sensor
-- [ ] [tft][servo] Add code for the servomotor **WIP**
-- [ ] [tft][wifi] Add code for the WIFI
+- [x] [tft][servo] Add code for the servo motor
+- [ ] [tft][wifi] Add code for the WIFI **WIP**
 - [ ] [tft][dht11] Add code for the temperature sensor
 
 ## Documentation :
