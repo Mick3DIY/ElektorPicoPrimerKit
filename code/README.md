@@ -27,11 +27,13 @@ If you don't have any error and see the default message, explore the other codes
 
 * `04_relay.py` : using the magnetic relay with buttons
 
-* `05_leds_ws2812.py` : using the strip of 8 LEDs (WS2812)
+* `05_leds_WS2812.py` : using the strip of 8 LEDs (WS2812)
 
 * `06_imu_MPU6050.py` : using the Inertial Measure Unit (MPU6050) with **pull-up resistors on SDA and SCL (4,7K Ohms each, to add)**
 
 * `07_distance_HCSR04.py` : using the ultrasonic distance sensor (HC-SR04)
+
+* `08_servomotor_SG90.py` : using the micro servomotor (SG90)
 
 ### Thonny IDE plotter window examples :
 

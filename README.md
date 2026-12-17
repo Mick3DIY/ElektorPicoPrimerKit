@@ -18,7 +18,7 @@ This kit consist of a main board with a TFT LCD screen (1.44" ST7735 driver) for
 * 1 strip of 8 LEDs (WS2812)
 * 1 Inertial Measure Unit (MPU6050) with 6 axes (accelerometer, gyroscope) and I2C communication (default address 0x68)
 * 1 ultrasonic distance sensor (HC-SR04)
-* 1 servomotor (SG90)
+* 1 micro servo motor (SG90)
 * 1 serial to WIFI (ESP module)
 * 1 humidity and temperature sensor (DHT11)
 
@@ -39,7 +39,7 @@ List of the connectors, pins, Pico GPIOs on the main board :
 | `CN3`      | GP9   | GP8   | VCC   | GND   | Inertial Measure Unit (MPU6050) |
 | `CN4`      | GP28  | GP27  | VCC   | GND   | |
 | `CN5`      | GP26  | GP21  | VCC   | GND   | Potentiometer, magnetic relay |
-| `CN6`      | GP16  | GP17  | VCC   | GND   | Strip LEDs (WS2812), distance sensor (HC-SR04) |
+| `CN6`      | GP16  | GP17  | VCC   | GND   | Strip LEDs (WS2812), distance sensor (HC-SR04), servo motor (SG90) |
 
 | Buttons | GPIO | LEDs    | GPIO |  Buzzer  | GPIO |
 |:-------:|:----:|:-------:|:----:|:--------:|:----:|
